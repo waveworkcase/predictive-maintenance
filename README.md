@@ -37,8 +37,8 @@ Python packages used in the notebook:
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-folder>
+git clone predictive-maintenance
+cd predictive-maintenance
 ```
 
 2. Create and activate a virtual environment (recommended):
@@ -127,7 +127,7 @@ Typical outputs generated after execution:
 ```bash
 git add .
 git commit -m "Add vibration forecasting notebook and documentation"
-git push origin <branch-name>
+git push origin main
 ```
 
 ## License
